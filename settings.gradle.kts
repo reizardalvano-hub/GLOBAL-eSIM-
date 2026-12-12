@@ -1,5 +1,6 @@
 
 
+
 pluginManagement {
     repositories {
         google()
@@ -18,4 +19,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "GLOBAL_ESIM"
 include(":app")
-
